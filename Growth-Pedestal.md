@@ -16,11 +16,12 @@ Designed to be improved, this block will increase the growth of all plants in an
 * Minecraft Emerald Block;
 * Farming  Tools Advanced Bone Meal;
 
-![Recipe Demo](https://imgur.com/TppUeCV)
+![growthpedestalrecipe](https://user-images.githubusercontent.com/52864251/61758701-b8102200-adbd-11e9-9f37-a461191e7f9f.png)
 
 ## Looks Like:
 
-![Looks Like Demo](https://imgur.com/DSRjHPy)
+![lookslike](https://user-images.githubusercontent.com/52864251/61758715-c9592e80-adbd-11e9-967f-50eb6cceac19.png)
+
 
 
 
