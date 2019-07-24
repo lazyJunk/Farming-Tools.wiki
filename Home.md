@@ -6,7 +6,7 @@
 
 * **1.12.2**:
   * Blocks:
-    * Growth Pedestal
+    * [Growth Pedestal](https://github.com/lazynessmind/Farming-Tools/wiki/Growth-Pedestal)
     * Fertilized Soil
   * Items:
     * Advanced Bone Meal
