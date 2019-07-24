@@ -4,3 +4,4 @@
     * [Fertilized Soil](https://github.com/lazynessmind/Farming-Tools/wiki/Fertilized-Soil)
   * Items:
     * [Advanced Bone Meal](https://github.com/lazynessmind/Farming-Tools/wiki/Advanced-Bone-Meal)
+  * [Configs](https://github.com/lazynessmind/Farming-Tools/wiki/Configs)
