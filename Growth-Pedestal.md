@@ -15,7 +15,7 @@ Designed to be improved, this block will increase the growth of all plants in an
 
 * Minecraft Mossy Cobblestone;
 * Minecraft Emerald Block;
-* Farming  Tools Advanced Bone Meal;
+* [Farming Tools Advanced Bone Meal](https://github.com/lazynessmind/Farming-Tools/wiki/Advanced-Bone-Meal);
 
 ![growthpedestalrecipe](https://user-images.githubusercontent.com/52864251/61758701-b8102200-adbd-11e9-9f37-a461191e7f9f.png)
 
