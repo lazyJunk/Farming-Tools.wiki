@@ -1,1 +1,6 @@
-ola
+* **1.12.2**:
+  * Blocks:
+    * [Growth Pedestal](https://github.com/lazynessmind/Farming-Tools/wiki/Growth-Pedestal)
+    * [Fertilized Soil](https://github.com/lazynessmind/Farming-Tools/wiki/Fertilized-Soil)
+  * Items:
+    * [Advanced Bone Meal](https://github.com/lazynessmind/Farming-Tools/wiki/Advanced-Bone-Meal)
