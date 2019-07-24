@@ -20,7 +20,7 @@ Designed to be improved, this block will increase the growth of all plants in an
 
 ## Looks Like:
 
-![Looks Like Demo](https://imgur.com/a/ZQkHyqg)
+![Looks Like Demo](https://imgur.com/DSRjHPy)
 
 
 
