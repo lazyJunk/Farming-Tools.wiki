@@ -4,7 +4,7 @@
 
 * **Fertilized Soil:** 
   * You can change the growth rate.
-* **Growth Pedestal Soil:** 
+* **Growth Pedestal:** 
   * You can change the growth rate.
 
 ## Items:
