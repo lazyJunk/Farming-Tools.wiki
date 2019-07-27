@@ -25,7 +25,9 @@ Works like vanilla bone meal, but better.
 
 ## Looks Like:
 
-![lookslike](https://user-images.githubusercontent.com/52864251/61759095-33260800-adbf-11e9-8008-54d85181d682.png)
-
+![advancedbonemeal_3](https://user-images.githubusercontent.com/52864251/61995538-c8582380-b081-11e9-8229-d5f3af3b9736.gif)
+![advancedbonemeal_0](https://user-images.githubusercontent.com/52864251/61995539-c8f0ba00-b081-11e9-85ec-e839db7c592b.gif)
+![advancedbonemeal_1](https://user-images.githubusercontent.com/52864251/61995540-c8f0ba00-b081-11e9-9967-343d1a1979d1.gif)
+![advancedbonemeal_2](https://user-images.githubusercontent.com/52864251/61995541-c8f0ba00-b081-11e9-8c11-4a02aa1e1877.gif)
 
 
