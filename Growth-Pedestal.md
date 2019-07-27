@@ -21,7 +21,7 @@ Designed to be improved, this block will increase the growth of all plants in an
 
 ## Looks Like:
 
-![lookslike](https://user-images.githubusercontent.com/52864251/61758715-c9592e80-adbd-11e9-967f-50eb6cceac19.png)
+![growthpedestal](https://user-images.githubusercontent.com/52864251/61995519-9646c180-b081-11e9-9d6e-a511c2c16e83.gif)
 
 
 
