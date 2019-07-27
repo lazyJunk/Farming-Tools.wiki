@@ -23,7 +23,9 @@ Doesn't need water because is alread watered.
 
 ## Looks Like:
 
-![2019-07-24_02 36 44](https://user-images.githubusercontent.com/52864251/61759298-fd355380-adbf-11e9-9d1a-c30ec7ac260b.png)
+
+![fertilizedsoil](https://user-images.githubusercontent.com/52864251/61995527-afe80900-b081-11e9-8d20-45d8d7bcc790.gif)
+
 
 
 
