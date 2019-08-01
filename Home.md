@@ -9,6 +9,10 @@
   * Blocks:
     * [Growth Pedestal](https://github.com/lazynessmind/Farming-Tools/wiki/Growth-Pedestal)
     * [Fertilized Soil](https://github.com/lazynessmind/Farming-Tools/wiki/Fertilized-Soil)
+    * [Harvester](https://github.com/lazynessmind/Farming-Tools/wiki/Harvester)
+    * [Planter](https://github.com/lazynessmind/Farming-Tools/wiki/Planter)
   * Items:
     * [Advanced Bone Meal](https://github.com/lazynessmind/Farming-Tools/wiki/Advanced-Bone-Meal)
+  * Enchantments:
+    * [3x3 Harvest](https://github.com/lazynessmind/Farming-Tools/wiki/3x3-Harvest)
   * [Configs](https://github.com/lazynessmind/Farming-Tools/wiki/Configs)
