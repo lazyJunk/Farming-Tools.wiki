@@ -19,6 +19,4 @@ Planting is boring. This one does it alone on 9x1x9.
 
 ## Looks Like:
 
-![planter](https://user-images.githubusercontent.com/52864251/62262038-3fd5dc00-b40f-11e9-9805-8e550cf6c225.gif)
-
-
+![planter](https://user-images.githubusercontent.com/52864251/62262252-ecb05900-b40f-11e9-8440-3a09ba52d52d.gif)
