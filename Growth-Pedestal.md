@@ -5,7 +5,7 @@ Designed to be improved, this block will increase the growth of all plants in an
 
 ## Features:
 
-* Grow the plants in an area of ​​9x1x9.
+* Grow the plants in an base area of ​​3x3x3.
 * Just work during the day.
 * Emits level seven light.
 
