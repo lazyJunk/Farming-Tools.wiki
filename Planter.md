@@ -4,6 +4,7 @@ Planting is boring. This one does it alone on 9x1x9.
 
 ## Features:
 
+* Works on 1x0x1 base area.
 * Need seeds and soil.
 * Works all day.
 
