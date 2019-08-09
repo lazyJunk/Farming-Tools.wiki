@@ -5,6 +5,7 @@ Maybe you need a hand to help you with the harvest. One hand and reap an area of
 
 ## Features:
 
+* Works on a 1x1x1 base area.
 * Need a hoe.
 * Works all day.
 
